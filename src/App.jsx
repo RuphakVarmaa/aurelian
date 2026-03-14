@@ -651,7 +651,7 @@ function Footer() {
         </div>
       </div>
       <div className="border-t border-ivory/5 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
-        <p className="text-ivory/20 text-xs">&copy; 2026 Aurelian Capital. All rights reserved.</p>
+        <p className="text-ivory/20 text-xs">&copy; 2026 Aurelian Capital. All rights reserved. Built by Ruphak Varmaa.</p>
         <div className="flex items-center gap-2">
           <div className="w-2 h-2 rounded-full bg-green-500 pulse-dot" />
           <span className="font-mono text-xs text-ivory/30">All Systems Operational</span>
